@@ -1,0 +1,5 @@
+* text=auto eol=lf
+PluginInterface.h -text
+TrafficMonitor-LICENSE.txt -text
+GPL.txt -text
+licenses/** -text
